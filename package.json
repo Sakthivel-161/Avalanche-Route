@@ -1,0 +1,21 @@
+{
+  "name": "avalanche-route",
+  "version": "1.0.0",
+  "description": "Backcountry route planner and avalanche risk assessment web application",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  },
+  "keywords": [
+    "avalanche",
+    "backcountry",
+    "route-planner",
+    "safety",
+    "mountaineering"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
